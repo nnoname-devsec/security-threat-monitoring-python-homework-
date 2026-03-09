@@ -1,0 +1,3 @@
+src_ip,alert,severity
+185.220.101.1,Possible Malware Traffic,2
+45.33.32.156,DNS Suspicious Query,3

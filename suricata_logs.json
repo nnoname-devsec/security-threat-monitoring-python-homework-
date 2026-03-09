@@ -1,0 +1,18 @@
+[
+  {
+    "event_type": "alert",
+    "src_ip": "185.220.101.1",
+    "alert": {
+      "signature": "Possible Malware Traffic",
+      "severity": 2
+    }
+  },
+  {
+    "event_type": "alert",
+    "src_ip": "45.33.32.156",
+    "alert": {
+      "signature": "DNS Suspicious Query",
+      "severity": 3
+    }
+  }
+]
